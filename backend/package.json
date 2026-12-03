@@ -1,11 +1,14 @@
 {
   "name": "nas100-journal-api",
-  "version": "1.0.0",
+  "version": "1.1.0",
+  "private": true,
   "type": "module",
+  "engines": { "node": ">=18" },
   "scripts": { "start": "node server.js", "dev": "node --watch server.js" },
   "dependencies": {
     "@libsql/client": "^0.14.0",
     "bcryptjs": "^2.4.3",
+    "compression": "^1.7.4",
     "cors": "^2.8.5",
     "express": "^4.19.2",
     "jsonwebtoken": "^9.0.2"
